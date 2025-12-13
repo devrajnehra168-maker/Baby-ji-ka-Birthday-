@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday My Love</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- balloons background -->
+  <div class="balloon-area">
+    <div class="balloon b1"></div>
+    <div class="balloon b2"></div>
+    <div class="balloon b3"></div>
+    <div class="balloon b4"></div>
+    <div class="balloon b5"></div>
+  </div>
+
+  <!-- confetti -->
+  <canvas id="confetti"></canvas>
+
+  <!-- PAGE 1: INTRO -->
+  <section class="screen active" id="page1">
+    <div class="card">
+      <h1>Hi My Love 💌</h1>
+      <p class="text">
+        Aaj tera special din hai, aur main chahta hoon teri har yaad ko
+        kuch special banata hoon. Chalo ek chhoti si journey pe chalte hain?
+      </p>
+      <button class="btn" data-next="page2">Haan, chal ✨</button>
+    </div>
+  </section>
+
+  <!-- PAGE 2: GIFT BOX -->
+  <section class="screen" id="page2">
+    <div class="card">
+      <h2>Tera Gift Waiting Hai 🎁</h2>
+      <p class="text">
+        Isme likha hai mere dil ki sabse khoobsurat baatein...
+      </p>
+      <div class="gift-box" id="giftBox">
+        <div class="gift-lid"></div>
+        <div class="gift-body"></div>
+      </div>
+      <p class="gift-text hidden">Tap the gift to open 💝</p>
+      <button class="btn" data-next="page3">Next ➜</button>
+    </div>
+  </section>
+
+  <!-- PAGE 3: FIRST MESSAGE -->
+  <section class="screen" id="page3">
+    <div class="card">
+      <h2>Tum Mere Liye...</h2>
+      <p class="text message-box">
+        Jo smile teri face par aati hai, usse meri sari tension chali jaati hai.
+        Tum bas smile kar do, aur duniya theek lagti hai. 🌟
+      </p>
+      <button class="btn" data-next="page4">Next ➜</button>
+    </div>
+  </section>
+
+  <!-- PAGE 4: BALLOON POP -->
+  <section class="screen" id="page4">
+    <div class="card">
+      <h2>Pop The Balloons 🎈</h2>
+      <p class="text">
+        Har balloon pop karte ho, mere dil se ek aur "I love you" nikalta hai...
+      </p>
+      <div class="pop-balloons">
+        <div class="pop-balloon" id="pop1">
+          <span class="love-text">I Love You</span>
+        </div>
+        <div class="pop-balloon" id="pop2">
+          <span class="love-text">I Love You</span>
+        </div>
+        <div class="pop-balloon" id="pop3">
+          <span class="love-text">I Love You</span>
+        </div>
+      </div>
+      <p class="pop-text hidden">Balloons pop ho gaye! 💖</p>
+      <button class="btn" data-next="page5">Next ➜</button>
+    </div>
+  </section>
+
+  <!-- PAGE 5: LOVE NOTES -->
+  <section class="screen" id="page5">
+    <div class="card">
+      <h2>Chhoti Si Baatein, Bohot Badi Feelings 💕</h2>
+      <div class="love-notes">
+        <div class="note">Tum meri pehli soch ho jab aankh khulti hai.</div>
+        <div class="note">Tum meri aakhri soch ho jab neend aati hai.</div>
+        <div class="note">Tum hi mera khushi ka sabse bada reason ho.</div>
+        <div class="note">Tum mere liye sirf loved nahi, sab kuch ho.</div>
+        <div class="note">Jo pal tumhare saath guzrte hain, wo real life ke sabse sundar pal hote hain.</div>
+        <div class="note">Aur I promise, har din tumhe prove karunga ki tum kitna special ho.</div>
+      </div>
+      <button class="btn" data-next="page6">Last One 💖</button>
+    </div>
+  </section>
+
+  <!-- PAGE 6: CAKE & FINAL WISH -->
+  <section class="screen" id="page6">
+    <div class="card">
+      <h1>Happy Birthday 🎂</h1>
+      
+      <!-- CAKE -->
+      <div class="cake-container">
+        <div class="cake">
+          <div class="cake-bottom"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-top"></div>
+          
+          <!-- CANDLE -->
+          <div class="candle-holder" id="candleHolder">
+            <div class="candle">
+              <div class="flame" id="flame"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="cake-text">Tap the cake to add candle 🕯️</p>
+
+      <!-- FIRE EFFECT -->
+      <div class="fire-container hidden" id="fireContainer">
+        <div class="fire"></div>
+      </div>
+
+      <p class="text big final-message hidden" id="finalMessage">
+        Happy Birthday, My Special One 🎉<br/>
+        I love you always and forever ❤️✨
+      </p>
+
+      <button class="btn hidden" id="celebrateBtn">Celebrate with Confetti 🎊</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
